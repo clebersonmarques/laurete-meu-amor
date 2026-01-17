@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Laurete Valer - De Cleberson Marques</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+   <style>
+        :root { --rose-primary: #4c0519; }
+        body { font-family: 'Inter', sans-serif; background-color: #fffdfa; color: var(--rose-primary); scroll-behavior: smooth; overflow-x: hidden; }
+        .font-romantic { font-family: 'Dancing Script', cursive; }
+        .font-elegant { font-family: 'Playfair Display', serif; }
+        
+        /* NOVO CSS PARA O VÍDEO NO FUNDO */
+        .bg-hero {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #video-fundo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -2;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
+        }
+
+        .overlay-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(76, 5, 25, 0.4), rgba(255, 253, 250, 1));
+            z-index: -1;
+        }
+
+        /* RESTANTE DA UI */
+        .photo-frame {
+            background: white; padding: 15px 15px 50px 15px; border-radius: 2px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1); transition: all 0.5s ease;
+        }
+        .photo-frame:hover { transform: scale(1.02) rotate(0deg) !important; box-shadow: 0 25px 50px rgba(76, 5, 25, 0.15); }
+        
+        .heart-float {
+            position: fixed; color: rgba(244, 63, 94, 0.2); pointer-events: none;
+            z-index: 0; animation: floatUp 15s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 0; }
+            50% { opacity: 0.5; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 1.2s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Estilo do botão de música */
+        #btnMusica {
+            position: fixed; bottom: 25px; right: 25px; z-index: 100;
+            background: #4c0519; color: white; width: 50px; height: 50px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <section class="bg-hero">
+    <video autoplay muted loop playsinline id="video-fundo">
+        <source src="Vídeo.mov" type="video/mp4">
+    </video>
+    <div class="overlay-video"></div>
+    <div class="relative z-10 text-center px-4 animate__animated animate__fadeIn">
+        <h2 class="text-white text-sm tracking-[0.5em] uppercase mb-6 font-semibold">Para o amor da minha vida</h2>
+        <h1 class="text-7xl md:text-9xl font-romantic text-white drop-shadow-2xl mb-6">Laurete Valer</h1>
+        <p class="text-rose-100 text-2xl font-elegant italic">"Onde meu coração encontrou morada."</p>
+    </div>
+</section>
+
+    <section class="max-w-4xl mx-auto px-6 py-32 text-center reveal">
+        <span class="text-rose-200 text-6xl">“</span>
+        <p class="text-3xl md:text-5xl font-elegant italic text-rose-900 leading-tight -mt-8">
+            Laurete, você é a melodia que faz meu mundo ter sentido. Cada segundo contigo é um tesouro.
+        </p>
+        <div class="mt-10 text-rose-500 font-romantic text-4xl">Com todo o meu amor, Cleberson</div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-6 space-y-48 pb-48">
+        
+        <div class="flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="flex-1 photo-frame" style="transform: rotate(-2deg)">
+                <img src="image7.jpeg" class="w-full h-[550px] object-cover" alt="Laurete">
+                <p class="font-romantic text-2xl mt-6 text-center text-rose-900/40">Minha Inspiração</p>
+            </div>
+            <div class="flex-1 space-y-6">
+                <h3 class="text-5xl font-elegant text-rose-900 font-bold">A tua luz</h3>
+                <p class="text-xl text-stone-600 leading-relaxed">Às vezes eu me pego apenas observando como você ilumina qualquer lugar onde entra. Laurete, não é apenas sua beleza que me encanta, mas essa aura de paz que você carrega.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="flex-1 photo-frame" style="transform: rotate(2deg)">
+                <img src="image11.jpeg" class="w-full h-[550px] object-cover" alt="Sorriso">
+                <p class="font-romantic text-2xl mt-6 text-center text-rose-900/40">Teu Sorriso</p>
+            </div>
+            <div class="flex-1 space-y-6 md:text-right">
+                <h3 class="text-5xl font-elegant text-rose-900 font-bold">Radiante</h3>
+                <p class="text-xl text-stone-600 leading-relaxed">Ver você sorrir é como assistir ao pôr do sol mais bonito todos os dias. Esse brilho no seu rosto é o que me motiva a ser alguém melhor a cada dia.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="flex-1 photo-frame" style="transform: rotate(-1deg)">
+                <img src="image0.jpeg" class="w-full h-[550px] object-cover" alt="Nós">
+                <p class="font-romantic text-2xl mt-6 text-center text-rose-900/40">Nós Dois</p>
+            </div>
+            <div class="flex-1 space-y-6">
+                <h3 class="text-5xl font-elegant text-rose-900 font-bold">Sempre Juntos</h3>
+                <p class="text-xl text-stone-600 leading-relaxed">Nos teus braços, o tempo não existe. É o meu refúgio seguro, Laurete. O lugar onde todas as minhas preocupações simplesmente desaparecem.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="flex-1 photo-frame" style="transform: rotate(1.5deg)">
+                <img src="image6.jpeg" class="w-full h-[550px] object-cover" alt="Olhar">
+                <p class="font-romantic text-2xl mt-6 text-center text-rose-900/40">Teu Olhar</p>
+            </div>
+            <div class="flex-1 space-y-6 md:text-right">
+                <h3 class="text-5xl font-elegant text-rose-900 font-bold">Meu Destino</h3>
+                <p class="text-xl text-stone-600 leading-relaxed">Existe um universo inteiro dentro dos teus olhos. Você é minha bússola, Laurete, o meu destino final e a minha maior felicidade.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="flex-1 photo-frame" style="transform: rotate(-2deg)">
+                <img src="image9.jpeg" class="w-full h-[550px] object-cover" alt="Elegância">
+                <p class="font-romantic text-2xl mt-6 text-center text-rose-900/40">Admiração</p>
+            </div>
+            <div class="flex-1 space-y-6">
+                <h3 class="text-5xl font-elegant text-rose-900 font-bold">Mulher Incrível</h3>
+                <p class="text-xl text-stone-600 leading-relaxed">Admiro a mulher forte, decidida e elegante que você é. Ter-te ao meu lado é o maior privilégio que a vida me deu.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="flex-1 photo-frame" style="transform: rotate(1deg)">
+                <img src="image5.jpeg" class="w-full h-[550px] object-cover" alt="Leveza">
+                <p class="font-romantic text-2xl mt-6 text-center text-rose-900/40">Leveza</p>
+            </div>
+            <div class="flex-1 space-y-6 md:text-right">
+                <h3 class="text-5xl font-elegant text-rose-900 font-bold">Amor Eterno</h3>
+                <p class="text-xl text-stone-600 leading-relaxed">Você trouxe uma leveza para a minha vida que eu nunca pensei ser possível. Momentos simples transformam-se em memórias que guardarei para sempre.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="max-w-3xl mx-auto px-6 py-40 text-center reveal">
+        <h2 class="font-romantic text-6xl text-rose-600 mb-8">Prometo-te...</h2>
+        <p class="text-2xl font-elegant text-stone-700 leading-relaxed italic">
+            "Prometo dar-te o melhor de mim todos os dias. Ser o teu porto, a tua calma e a tua maior aventura. O meu amor por ti, Laurete Valer, só crescerá até ao fim dos tempos."
+        </p>
+    </section>
+
+    <footer class="py-20 bg-rose-950 text-center text-white">
+        <p class="text-3xl font-romantic mb-4">Laurete Valer & Cleberson Marques</p>
+        <div class="flex justify-center gap-4 text-rose-400 mb-6">♥ ♥ ♥</div>
+        <p class="text-rose-200/40 text-xs uppercase tracking-widest font-bold">Sempre teu, Cleberson</p>
+    </footer>
+
+    <script>
+        // Animação ao descer a página
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        window.addEventListener("load", reveal);
+        
+        // Corações flutuantes
+        for(let i=0; i<15; i++) {
+            let heart = document.createElement('div');
+            heart.className = 'heart-float';
+            heart.innerText = '♥';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDelay = Math.random() * 12 + 's';
+            heart.style.fontSize = (Math.random() * 15 + 10) + 'px';
+            document.body.appendChild(heart);
+        }
+    </script>
+</body>
+<audio id="meuAudio" loop preload="auto">
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div id="btnMusica" onclick="toggleMusica()">
+    <span id="iconeMusica">🎵</span>
+</div>
+
+<script>
+    const audio = document.getElementById('meuAudio');
+    const icone = document.getElementById('iconeMusica');
+
+    // Função para tocar a música
+    function tocarAgora() {
+        audio.play().then(() => {
+            icone.innerText = '⏸️';
+        }).catch(error => {
+            console.log("Autoplay bloqueado, aguardando clique...");
+        });
+    }
+
+    // Tenta tocar ao primeiro clique em qualquer lugar da página
+    document.body.addEventListener('click', function() {
+        tocarAgora();
+    }, { once: true });
+
+    // Tenta tocar ao rolar a página
+    window.addEventListener('scroll', function() {
+        tocarAgora();
+    }, { once: true });
+
+    // Função para o botão manual
+    function toggleMusica() {
+        if (audio.paused) {
+            audio.play();
+            icone.innerText = '⏸️';
+        } else {
+            audio.pause();
+            icone.innerText = '🎵';
+        }
+    }
+</script>
+</html>
